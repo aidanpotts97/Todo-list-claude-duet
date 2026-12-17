@@ -1,22 +1,22 @@
 {
   "expo": {
-    "name": "Example App",
-    "slug": "example-app",
+    "name": "Todo List - Claude Duet",
+    "slug": "todo-list-claude-duet",
     "version": "1.0.0",
     "orientation": "default",
     "runtimeVersion": {
       "policy": "appVersion"
     },
     "icon": "./assets/images/icon.png",
-    "scheme": "expoapp",
+    "scheme": "todolistclaudeduet",
     "userInterfaceStyle": "automatic",
     "ios": {
       "icon": "./assets/expo.icon",
-      "bundleIdentifier": "com.example.app",
+      "bundleIdentifier": "com.aidanpotts.todolistclaudeduet",
       "supportsTablet": true
     },
     "android": {
-      "package": "com.example.app",
+      "package": "com.aidanpotts.todolistclaudeduet",
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/images/android-icon-foreground.png",

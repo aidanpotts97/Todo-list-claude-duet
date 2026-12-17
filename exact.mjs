@@ -158,4 +158,4 @@ if (process.env.EXACT_REFRESH_FILE_DEPENDENCIES === EXACT) {
   try { installedFileDependencies(import.meta.dir); } finally { release(); }
 }
 const { run } = await import(resolve(EXACT, 'scripts/app-cli.mjs'));
-process.exit(await run({ dir: import.meta.dir, name: "example-app", commit, exact2: EXACT, args: process.argv.slice(2) }));
+process.exit(await run({ dir: import.meta.dir, name: "todo-list-claude-duet", commit, exact2: EXACT, args: process.argv.slice(2) }));

@@ -30,16 +30,18 @@
     }
   },
   "$schema": ".exact/checkout/scripts/app.schema.json",
-  "name": "Example App",
-  "short_name": "Example App",
-  "id": "com.example.app",
+  "name": "Todo List - Claude Duet",
+  "short_name": "Todo List - Claude Duet",
+  "id": "com.aidanpotts.todolistclaudeduet",
   "start_url": "/",
   "display": "standalone",
   "app": {
-    "id": "com.example.app",
-    "name": "Example App"
+    "id": "com.aidanpotts.todolistclaudeduet",
+    "name": "Todo List - Claude Duet"
   },
-  "launch": ["observe"],
+  "launch": [
+    "observe"
+  ],
   "moduleConfig": {
     "observe": {
       "projectId": "REPLACE_WITH_EAS_PROJECT_ID"

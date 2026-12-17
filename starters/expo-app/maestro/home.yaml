@@ -1,7 +1,19 @@
-# Opens the app and checks that the Home screen loads.
+# Opens the app, adds a task, ticks it off and deletes it.
 # Change appId when the bundle id changes (scripts/rename.sh does it).
-appId: com.example.app
+appId: com.aidanpotts.todolistclaudeduet
 ---
-- launchApp
-- assertVisible: "get started"
-- takeScreenshot: home
+- launchApp:
+    clearState: true
+- assertVisible: "Nothing to do yet"
+- tapOn:
+    id: "new-todo-input"
+- inputText: "Buy milk"
+- tapOn:
+    id: "add-todo-button"
+- assertVisible: "Buy milk"
+- assertVisible: "1 task left"
+- tapOn: "Buy milk"
+- assertVisible: "0 tasks left"
+- takeScreenshot: todo-done
+- tapOn: "Delete Buy milk"
+- assertVisible: "Nothing to do yet"

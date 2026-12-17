@@ -25,7 +25,7 @@ backend: none                 # none | fly-snapback
 #    appdrop    one share link. A free Apple ID works (about 7 days per install).
 #    testflight Apple's tester app. The agent asks before every upload.
 #    launch     Expo Launch, from a browser. Expo apps only, and the repo must be public.
-install_on_iphone: internal   # expo-go | internal | appdrop | testflight | launch
+install_on_iphone: expo-go, appdrop  # expo-go | internal | appdrop | testflight | launch
 
 # 4. Expo services. yes or no for each.
 simulators: yes               # yes | no   cloud iPhone screenshots before every install or update

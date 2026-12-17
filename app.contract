@@ -1,4 +1,4 @@
-// Example App: two tabs, an adaptive frame, and the native pieces the first
+// Todo List - Claude Duet: two tabs, an adaptive frame, and the native pieces the first
 // device build must already contain. Over-the-air updates can change words,
 // layout numbers and TypeScript. They cannot add a native capability that this
 // file did not already use. Linked here before that build:
@@ -18,7 +18,7 @@ routes nav
   tab feedback "/feedback"
 
 component ExampleApp
-  resource greeting = greeting("Example App") as shape Greeting
+  resource greeting = greeting("Todo List - Claude Duet") as shape Greeting
   resource viewport = exactViewport() as shape Viewport
   resource slack = slackConfig() as shape SlackConfig
   state liked = false
@@ -43,7 +43,7 @@ component ExampleApp
               column navigationKey=`${e.id}` position="absolute" inset=0
                 display="flex" flex-direction="column"
                 header display="flex" align-items="center" gap=8 padding=(folded ? 8 : 16)
-                  text "Example App" role="heading" aria-level=1 flex=1
+                  text "Todo List - Claude Duet" role="heading" aria-level=1 flex=1
                   button press=like aria-label=(liked ? "Unlike" : "Like") testId="like"
                     image (liked ? "symbol:heart-fill" : "symbol:heart")
                 if t.name == "home"
