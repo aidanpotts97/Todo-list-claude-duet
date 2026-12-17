@@ -44,6 +44,15 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
+    },
+    "owner": "aidanpotts",
+    "extra": {
+      "eas": {
+        "projectId": "e4bbe20c-0153-44ff-87b9-a92f3357b60e"
+      }
+    },
+    "updates": {
+      "url": "https://u.expo.dev/e4bbe20c-0153-44ff-87b9-a92f3357b60e"
     }
   }
 }
